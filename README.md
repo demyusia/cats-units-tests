@@ -1,5 +1,5 @@
 # Модульное тестирование (Unit Tests): Программа исследования кошачьих
-[![CI](https://github.com/demyusia/cats-units-tests/actions/workflows/ci.yml/badge.svg)](https://github.com/demyusia/cats-units-tests/actions/workflows/ci.yml)
+[![CI](https://github.com/demyusia/cats-units-tests/actions/workflows/ci.yml/badge.svg)](https://github.com/demyusia/cats-units-tests/actions/workflows/ci.yml) [![JaCoCo Report](https://img.shields.io/badge/JaCoCo%20Report-View-blue)](https://demyusia.github.io/cats-units-tests/)
 
 Проект посвящен комплексному модульному тестированию внутренней логики приложения для наблюдения за семейством кошачьих (`Feline`, `Cat`, `Lion`, `Alex`).
 
