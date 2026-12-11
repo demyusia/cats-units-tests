@@ -1,4 +1,5 @@
 # Модульное тестирование (Unit Tests): Программа исследования кошачьих
+[![CI](https://github.com/demyusia/cats-units-tests/actions/workflows/ci.yml/badge.svg)](https://github.com/demyusia/cats-units-tests/actions/workflows/ci.yml)
 
 Проект посвящен комплексному модульному тестированию внутренней логики приложения для наблюдения за семейством кошачьих (`Feline`, `Cat`, `Lion`, `Alex`).
 
@@ -8,6 +9,7 @@
 * **Мокинг и изоляция:** Mockito
 * **Контроль покрытия:** Плагин JaCoCo (Maven)
 * **Сборщик проектов:** Maven
+* **CI:** GitHub Actions
 
 ---
 
@@ -38,3 +40,10 @@
 mvn verify
 ```
 *После успешного выполнения html-отчет JaCoCo будет сгенерирован по пути: `target/site/jacoco/index.html`.*
+
+
+## Отчёт последнего прогона в CI
+Тесты запускаются автоматически при каждом push в ветку `main`, отчёт JaCoCo публикуется на GitHub Pages.
+Отчёт о покрытии: https://demyusia.github.io/cats-units-tests/
+
+В отчёте классы `Lion`, `AlexLion`, `Feline` и `Cat` покрыты на 100%. Итоговые 90% по пакету складываются потому, что базовый класс `Animal` тестами не покрывался.
